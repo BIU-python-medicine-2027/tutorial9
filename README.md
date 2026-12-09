@@ -27,4 +27,4 @@ No commit is required for the tutorial itself (PS9 is the submission).
 
 ## Autograder
 
-After you save `config.yaml` and a `.joblib` model, Classroom grades accuracy on a hidden penguins test set (exactly **two** features, accuracy **> 0.8**). You can also run the check locally with the files under `.tests/`.
+After you save `config.yaml` and a `.joblib` model, Classroom grades accuracy on a hidden penguins test set (exactly **two** features, accuracy **> 0.8**).
